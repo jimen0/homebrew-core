@@ -49,6 +49,7 @@ class Colima < Formula
     environment_variables PATH: std_service_path_env
     error_log_path var/"log/colima.log"
     log_path var/"log/colima.log"
+    stop_timeout 120
     working_dir Dir.home
   end
 
